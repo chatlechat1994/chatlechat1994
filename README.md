@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Fred | QA Engineer & Test Automation Specialist
+# 👋 Hi, I'm Fredd | QA Engineer & Test Automation Specialist
 
 > A quality assurance professional with a strong foundation in manual testing methodologies, transitioning deep exploratory insights into modern UI automation frameworks, API validation engines, and high-throughput performance testing matrices.
 
@@ -20,14 +20,17 @@
 
 ## 🧪 Featured Portfolio Projects
 
-### 📈 [k6-Performance-Testing](https://github.com/chatlechat1994/K6-Performance-Testing)
-*Bridging Manual Analysis with Scale:* Moving beyond manual single-user verification to simulate enterprise-grade stress and spike workloads using **k6**. This suite executes concurrent user scenarios and compiles dashboard execution evidence tracking response time percentiles and throughput bottlenecks.
-
-### 🐍 [Python-Advanced-DDT](https://github.com/chatlechat1994/Python-Advanced-DDT-)
-*Optimizing Manual Test Layouts:* Taking traditional manual test case matrices (Positive/Negative/Edge-case inputs) and automating them via **Pytest** and **Pandas**. Leverages **Faker** to generate hundreds of unique data profiles dynamically, eliminating manual data entry while expanding test coverage.
-
-### 🕸️ [Smart-Scrapper](https://github.com/chatlechat1994/Smart-Scrapper)
-*Automating E-Commerce Verification:* A modular data collection framework built to replace repetitive manual content inspections. It targets dynamic DOM structural paths, sanitizes raw HTML strings into valid data types, and exports everything into structured CSV data matrices.
+| Repository / Architecture | Primary Stack | Core Engineering Focus & Objectives |
+| :--- | :--- | :--- |
+| 📋 **[Manual-Testing-Strategy](https://github.com/chatlechat1994/Manual-Testing-Strategy)** | Test Plans, Bug Tracking | **Core Strategy & Architecture:** Houses analytical test case design matrices, regression coverage maps, and professional defect reports that lay the blueprint for development. |
+| 🏗️ **[Hybrid-Automation-Framework](https://github.com/chatlechat1994/Hybrid-Automation-Framework)** | Python, Selenium, REST API | **Unified Testing Engine:** Blends Page Object Model (POM) UI patterns and API validation layers into a single execution core. |
+| 🧪 **[SauceDemo-Automation-POM](https://github.com/chatlechat1994/SauceDemo-Automation-POM)** | UI Automation, POM Pattern | **E-Commerce Regression Core:** Implements industry-standard Page Object Model architecture to validate user state persistence, cart validation rules, and checkout success gates. |
+| 🏨 **[Hotel-Booking-Automation](https://github.com/chatlechat1994/Hotel-Booking-Automation)** | UI Automation, Web Testing | **Complex Workflow Validation:** Automates stateful, multi-step user journeys involving dynamic reservation date pickers and guest selection modules. |
+| 📡 **[API-Automation-Postman](https://github.com/chatlechat1994/API-Automation-Postman)** | Postman, JavaScript, REST | **API Lifecycle Validation:** Features environment-scoped collections, automated assertion scripts, and request chains to validate backend integrity. |
+| 📈 **[k6-Performance-Testing](https://github.com/chatlechat1994/K6-Performance-Testing)** | k6, JavaScript, Metrics | **Scale & Load Simulation:** Transforms manual specs into enterprise stress/spike tests tracking response time percentiles. |
+| 🐍 **[Python-Advanced-DDT](https://github.com/chatlechat1994/Python-Advanced-DDT-)** | Pytest, Pandas, Faker | **Data-Driven Automation:** Optimizes manual matrices by auto-generating 50+ unique mock profiles per run. |
+| 🕸️ **[Smart-Scrapper](https://github.com/chatlechat1994/Smart-Scrapper)** | Python, BeautifulSoup | **Data Integrity & Extraction:** Automates manual content audits, parsing dynamic DOM paths into structured CSV datasets. |
+| 🛍️ **[ecommerce-web-extractor](https://github.com/chatlechat1994/ecommerce-web-extractor)** | Python, Automation | **E-Commerce Target Validation:** A targeted extraction utility designed to systematically parse retail listings, verifying content display logic and structural layout consistency. |
 
 ---
 
