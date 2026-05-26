@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Fredd | QA Engineer & Test Automation Specialist
+# 👋 Hi, I'm Fred | QA Engineer & Test Automation Specialist
 
 > A quality assurance professional with a strong foundation in manual testing methodologies, transitioning deep exploratory insights into modern UI automation frameworks, API validation engines, and high-throughput performance testing matrices.
 
